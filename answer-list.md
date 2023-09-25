@@ -31,6 +31,7 @@ Here are some guides on how to do things that have been contributed:
 
 *Extending the UI*
 - [Initial concepts in UI extension](./ui_1_starting)
+- [Some more advanced UI extension](./ui_2_starting)
 - [Getting control_after_generate](./control_after_generate)
 
 ## Credits
