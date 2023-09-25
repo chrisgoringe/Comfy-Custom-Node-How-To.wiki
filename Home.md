@@ -9,6 +9,10 @@ An unofficial, practical, collaborative Q&A to getting started developing custom
 
 *Q&A* - The form is (at least to start with) expected to be vaguely question and answer-like, using github issues to track open questions.
 
+## The Q&A
+
+[Q&A](./answer-list)
+
 ## How to collaborate
 
 **Ask a question** How do I do X in a custom node? Post it as an [issue](https://github.com/chrisgoringe/Comfy-Custom-Node-How-To/issues).
