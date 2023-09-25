@@ -11,8 +11,7 @@ If you've got a question not answered here, post it as an [issue](https://github
 
 In the ComfyUI repository, the folder `custom_nodes` you'll find `example_node.py.examples`. That's worth reading. 
 
-- [A simple custom node explained](./answers/simple_node) 
-- [How to get ComfyUI to load a custom node](./answers/deploying%20a%20custom%20node)
+- [A simple custom node explained](./A simple node)
 
 ## Going further
 
