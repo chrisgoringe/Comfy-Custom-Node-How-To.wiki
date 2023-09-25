@@ -11,15 +11,15 @@ If you've got a question not answered here, post it as an [issue](https://github
 
 In the ComfyUI repository, the folder `custom_nodes` you'll find `example_node.py.examples`. That's worth reading. 
 
-- [A simple custom node explained](./A simple node)
+- [A simple custom node explained](./simple_node)
 
 ## Going further
 
 `nodes.py` in the top level of the ComfyUI directory has the definitions of lots of the built in nodes. Look at the code for a node that does something a bit like you want.
 
 Here are some guides on how to do things that have been contributed:
-- [Hidden inputs](./answers/hidden_inputs)
-- [Communicating with the javascript](./answers/front_end)
+- [Hidden inputs](hidden_inputs)
+- [Communicating with the javascript](./front_end)
 - [Subclassing custom nodes](./answers/subclassing)
 - [What python objects represent the input and output types?](./answers/data_types)
 - [What order are nodes executed in?](./answers/execution_order)
