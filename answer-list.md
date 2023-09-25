@@ -24,6 +24,7 @@ Here are some guides on how to do things that have been contributed:
 - [Subclassing custom nodes](./subclassing)
 - [What python objects represent the input and output types?](./data_types)
 - [What order are nodes executed in?](./execution_order)
+- [Custom data types](./custom_data_types)
 
 ## Credits
 
