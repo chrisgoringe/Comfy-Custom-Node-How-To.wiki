@@ -30,7 +30,7 @@ Here are some guides on how to do things that have been contributed:
 - [Custom data types](./custom_data_types)
 
 *Extending the UI*
-- [Initial concepts in UI extension](./ui_starting)
+- [Initial concepts in UI extension](./ui_1_starting)
 - [Getting control_after_generate](./control_after_generate)
 
 ## Credits
