@@ -31,7 +31,6 @@ Here are some guides on how to do things that have been contributed:
 
 *Extending the UI*
 - [Initial concepts in UI extension](./ui_starting)
-- [Communicating with the ui](./front_end)
 
 ## Credits
 
