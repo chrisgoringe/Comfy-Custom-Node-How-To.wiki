@@ -28,6 +28,9 @@ Here are some guides on how to do things that have been contributed:
 *Stuff which (might) involve the UI (javascript)*
 - [What order are nodes executed in?](./execution_order)
 - [Custom data types](./custom_data_types)
+
+*Extending the UI*
+- [Initial concepts in UI extension](./ui_starting)
 - [Communicating with the ui](./front_end)
 
 ## Credits
