@@ -42,7 +42,7 @@ Walking through that:
 
 ## What method names?
 
-Search in app.js for `invokeExtensionsAsync` - these are the methods that can be used at 2 to get your code called during the startup process.
+Search in app.js for `invokeExtensions` - these are the methods that can be used at 2 to get your code called during the startup process.
 
 | Method | Parameters | Called | Returns |
 |-|-|-|-|
@@ -53,6 +53,7 @@ Search in app.js for `invokeExtensionsAsync` - these are the methods that can be
 | nodeCreated | The ComfyNode object for a node type | Once for each node type as created |
 | beforeRegisterNodeDef | The ComfyNode object for a node type, and it's node_data | Once for each node type after created, before registering with LiteGraph |
 | registerCustomNodes | None | Once after all custom node types have been added | 
+| loadedGraphNode | node | for each node when it is loaded | not called async |
 
 ## How to deploy JavaScript
 
