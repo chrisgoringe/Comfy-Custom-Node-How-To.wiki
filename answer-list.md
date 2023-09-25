@@ -19,12 +19,16 @@ In the ComfyUI repository, the folder `custom_nodes` you'll find `example_node.p
 `nodes.py` in the top level of the ComfyUI directory has the definitions of lots of the built in nodes. Look at the code for a node that does something a bit like you want.
 
 Here are some guides on how to do things that have been contributed:
+
+*Backend (python)*
 - [Hidden inputs](hidden_inputs)
-- [Communicating with the javascript](./front_end)
 - [Subclassing custom nodes](./subclassing)
 - [What python objects represent the input and output types?](./data_types)
+
+*Stuff which (might) involve the UI (javascript)*
 - [What order are nodes executed in?](./execution_order)
 - [Custom data types](./custom_data_types)
+- [Communicating with the ui](./front_end)
 
 ## Credits
 
