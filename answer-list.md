@@ -20,9 +20,9 @@ In the ComfyUI repository, the folder `custom_nodes` you'll find `example_node.p
 Here are some guides on how to do things that have been contributed:
 - [Hidden inputs](hidden_inputs)
 - [Communicating with the javascript](./front_end)
-- [Subclassing custom nodes](./answers/subclassing)
-- [What python objects represent the input and output types?](./answers/data_types)
-- [What order are nodes executed in?](./answers/execution_order)
+- [Subclassing custom nodes](./subclassing)
+- [What python objects represent the input and output types?](./data_types)
+- [What order are nodes executed in?](./execution_order)
 
 ## Credits
 
