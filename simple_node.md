@@ -26,7 +26,7 @@ The code defines the inputs (`INPUT_TYPES`), the outputs (`RETURN_TYPES` and `RE
 
 `FUNCTION` is the name of the function that the node will call when it is executed (in this case, `invert`). 
 
-`RETURN_TYPES` is a tuple of strings that specify the [data type](./data_types.md) of the outputs. Notice that trailing comma in `("IMAGE",)`? That's because python would interpret `("IMAGE")` as a string, and then when that gets treated as an interator, it would give `"I"`, then `"M"`, then...
+`RETURN_TYPES` is a tuple of strings that specify the [data type](./data_types) of the outputs. Notice that trailing comma in `("IMAGE",)`? That's because python would interpret `("IMAGE")` as a string, and then when that gets treated as an interator, it would give `"I"`, then `"M"`, then...
 
 `RETURN_NAMES` is a tuple of string that specify the name of the outputs. It's optional - if you don't provide `RETURN_NAMES`, `RETURN_TYPES` is used.
 
