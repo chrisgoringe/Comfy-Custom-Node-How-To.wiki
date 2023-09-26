@@ -20,7 +20,7 @@ In the init() of your extension (code summarized from ttN)
 				content: "My Menu Option",                                      // with a name
 				callback: () => { LGraphCanvas.prototype.myFunction(node) ; }   // and the callback 
 			},
-                	null                                                    // (don't think this is needed for splice?)
+                	null                                                    // a divider
 		);
 		return options;                                                 // and return the options
 	};  
