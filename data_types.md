@@ -6,7 +6,7 @@
 |CONDITIONING|a list of conditionings|see below|
 |FLOAT|float|As an input you can specify "min", "max", "default", "step"|
 |IMAGE|torch.Tensor with shape (B,H,W,C)| A batch of B images. C=3 (RGB) |
-|INT|int|As an input you can specify "min", "max", "default", "step" |
+|INT|int|As an input you can specify "min", "max", "default" |
 |LATENT|dict|'samples' is the key for the samples as a torch.Tensor|
 |MODEL|model_base.BaseModel or model_base.SD21UNCLIP|see model_base.py|
 |STRING|str|As an input type a "default" *must* be provided |
