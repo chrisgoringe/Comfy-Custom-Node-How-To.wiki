@@ -41,5 +41,5 @@ Answers contributed (knowingly or not...) by:
 - [chrisgoringe](https://github.com/chrisgoringe)
 - [Lerc](https://github.com/Lerc)
 - [pitzips](https://www.reddit.com/user/pitzips/)
-- WAS on [ComfyUI dev](https://matrix.to/#/#comfyui_dev:matrix.org)
+- @wasasquatch:matrix.org on [ComfyUI dev](https://matrix.to/#/#comfyui_dev:matrix.org)
 - [TinyTerra](https://github.com/TinyTerra)
