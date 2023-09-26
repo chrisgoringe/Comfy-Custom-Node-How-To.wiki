@@ -30,3 +30,7 @@ A CLIP object holds:
 ## comfy.sd.VAE
 
 A VAE is basically a wrapper for its `self.first_stage_model`, which is an `ldm.models.autoencoder.AutoencoderKL`
+
+## Patches
+
+Models in Comfy are (can be) wrapped in a ModelPatcher class which allows patches (such as LoRAs) to be applied to them; the ModelPatcher basically just holds the patches until the model is run, and then they are applied to the appropriate steps of the model. 
