@@ -11,4 +11,6 @@ An *optional* input (but not a required one) can be specified with type '*'
         # anything will be passed if the node is connected
 ```
 
-You can connect any output to a * node, except that they don't play nicely with primitives or reroutes.
+If you do this with a required node, you'll get a validation error.
+
+You can connect any output to an optional * node, but they don't play nicely with primitives or reroutes.
