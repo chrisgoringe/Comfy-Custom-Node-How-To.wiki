@@ -36,6 +36,7 @@ Here are some guides on how to do things that have been contributed:
 - [Initial concepts in UI extension](./ui_1_starting)
 - [Some more advanced UI extension](./ui_2)
 - [Getting control_after_generate](./control_after_generate)
+- [Changing the value of a widget](./changing_widgets)
 
 ## Credits
 
