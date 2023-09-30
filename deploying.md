@@ -17,3 +17,5 @@ NODE_CLASS_MAPPINGS = { "my unique name" : SimpleCustomNode }
 NODE_DISPLAY_NAME_MAPPINGS = { "my unique name" : "Image inverter" }
 __all__ = ['NODE_CLASS_MAPPINGS', 'NODE_DISPLAY_NAME_MAPPINGS']
 ```
+
+Not sure what an `__init__.py` file is? It's what python loads when a module (directory) gets imported. For custom nodes you just need to know that you create a directory (in `custom_nodes`), and in that directory you have your source code file, and the __init__.py with the code above in. It doesn't need anything else (for now).
