@@ -40,9 +40,13 @@ Here are some guides on how to do things that have been contributed:
 
 ## Credits
 
-Answers contributed (knowingly or not...) by:
+The following people have answered questions, or asked good ones, or made helpful suggestions, or written good clean code that I learned from. 
+
+Their inclusion here doesn't imply that they know about this wiki, or approve of it! Just that they have been part of making it happen, whether they know that or not :).
+
 - [chrisgoringe](https://github.com/chrisgoringe)
 - [Lerc](https://github.com/Lerc)
 - [pitzips](https://www.reddit.com/user/pitzips/)
 - @wasasquatch:matrix.org on [ComfyUI dev](https://matrix.to/#/#comfyui_dev:matrix.org)
 - [TinyTerra](https://github.com/TinyTerra)
+- [Poyojo](https://www.reddit.com/user/Poyojo/)
