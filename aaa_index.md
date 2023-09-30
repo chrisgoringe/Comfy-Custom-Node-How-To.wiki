@@ -2,6 +2,15 @@
 
 If you've got a question not answered here, post it as an [issue](https://github.com/chrisgoringe/Comfy-Custom-Node-How-To/issues).
 
+## A shameless plug
+
+I've learned most of what I know by writing custom nodes and solving problems as I've gone along. I try to make the code I write as clean and clear as I can, if only so that I can read it in the future. So this is a shameless plug for some of my custom nodes - the excuse being that you can read the code and see how I did things.
+
+- [Custom core](https://github.com/chrisgoringe/cg-custom-core) - not a custom node, but some core tools. In particular, `ui_decorator.py`, `ui_output_dispatch.js` and `ui_output.js` make it *really* easy for the python code to make things happen in the UI.
+- [Image picker](https://github.com/chrisgoringe/cg-image-picker) - nodes that pause the execution and let you choose an image to continue with. Illustrates adding a route to the api so the javascript can message the backend in mid execution.
+- [Use Everywhere](https://github.com/chrisgoringe/cg-use-everywhere) - nodes that edit the prompt before it gets sent to invisibly connect broadcast nodes to unconnected inputs. 
+- [Variation Seeds](https://github.com/chrisgoringe/cg-noise) - aka noise hijack - illustrates a way of changing the core backend behaviour without rewriting the core code.
+
 ## Starting Points
 
 - ComfyUI uses nodes to do all the work of stable diffusion. It comes with lots of them out of the box, but if you want to do something that can't be done with one that already exists, you can create new nodes.
