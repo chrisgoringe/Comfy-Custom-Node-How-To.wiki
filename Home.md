@@ -11,4 +11,4 @@ An unofficial, practical, collaborative Q&A to getting started developing custom
 
 ## The Q&A
 
-[Q&A](./answer-list)
+[Q&A](./aaa_index)
