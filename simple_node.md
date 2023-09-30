@@ -22,7 +22,7 @@ class SimpleCustomNode:
 
 The code defines the inputs (`INPUT_TYPES`), the outputs (`RETURN_TYPES` and `RETURN_NAMES`), the actual function (`FUNCTION` and `invert`), and where to find it in the add nodes menu (`CATEGORY`).
 
-`CATEGORY` is pretty obvious, right?
+`CATEGORY` is where the node will be found in the ComfyUI 'Add Node' menu. So the example above will put the custom node under a menu item 'examples'. You can do a path to get submenus (like `CATEGORY = "examples/simple"` will make a submenu simple inside the menu examples (like "latent/inpaint" in the built in nodes).
 
 `FUNCTION` is the name of the function that the node will call when it is executed (in this case, `invert`). 
 
