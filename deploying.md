@@ -9,6 +9,10 @@ NODE_CLASS_MAPPINGS = { "my unique name" : SimpleCustomNode }
 NODE_DISPLAY_NAME_MAPPINGS = { "my unique name" : "Image inverter" }
 ```
 
+Here's a screenshot of it working...
+![screenshot](images/invert.png)
+
+
 But it's better practice for custom nodes to be in their own subdirectories (and if you're going to deploy them through git that's how they'll end up), in which case you need to add an `__init__.py` file, which will look like this:
 
 ```python
