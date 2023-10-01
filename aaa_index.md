@@ -47,6 +47,7 @@ Here are some guides on how to do things that have been contributed:
 - [Getting control_after_generate](./control_after_generate)
 - [Changing the value of a widget](./changing_widgets)
 - [Adding and removing widgets](./remove_or_add_widget)
+- [Setting the color of an input dot](./input_dot_color)
 
 ## Credits
 
