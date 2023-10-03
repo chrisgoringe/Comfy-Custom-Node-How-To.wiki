@@ -9,7 +9,7 @@ I've learned most of what I know by writing custom nodes and solving problems as
 
 # Unofficial practical collaborative Q&A on developing custom nodes
 
-If you've got a question not answered here, post it as an [issue](https://github.com/chrisgoringe/Comfy-Custom-Node-How-To/issues).
+If you've got a question not answered here, post it as an [issue](https://github.com/chrisgoringe/Comfy-Custom-Node-How-To/issues). The contents of this Q&A are things I've learned as I've got into custom node development. It's not systematic or complete. But I like working out how things work, so if you ask an interesting question it's likely I'll try to answer it!
 
 ## Starting Points
 
