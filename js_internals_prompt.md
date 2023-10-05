@@ -11,9 +11,9 @@ app.graphToPrompt();
 
 So to see what the prompt would be for the current workflow, you can await it:
 ```javascript
-    const p = StructuredClone(await app.graphToPrompt());
+    const p = structuredClone(await app.graphToPrompt());
 ```
-I'm not sure if the `StructuredClone` is essential, but doing it ensures that if you do make changes they are only to your copy, not to any underlying objects - and since the underlying code may change in future releases, it's better to be safe.
+I'm not sure if the `structuredClone` is essential, but doing it ensures that if you do make changes they are only to your copy, not to any underlying objects - and since the underlying code may change in future releases, it's better to be safe.
 
 If you want to change the prompt that gets sent, then hijack this call
 ```javascript
