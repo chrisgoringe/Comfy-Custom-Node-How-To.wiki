@@ -50,6 +50,9 @@ Here are some guides on how to do things that have been contributed:
 - [Setting the color of an input dot](./input_dot_color)
 - [Adding to the canvas menu](./canvas_menu)
 
+*Javascript core internals*
+- [The prompt object](./js_internals_prompt)
+
 ## Credits
 
 The following people have answered questions, or asked good ones, or made helpful suggestions, or written good clean code that I learned from. 
