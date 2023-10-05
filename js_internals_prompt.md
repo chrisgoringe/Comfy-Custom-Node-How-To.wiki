@@ -24,7 +24,7 @@ If you want to change the prompt that gets sent, then hijack this call
         */
         _original_graphToPrompt = app.graphToPrompt;
         app.graphToPrompt = async function () {
-            const p = StructuredClone(await app.graphToPrompt());
+            const p = StructuredClone(await _original_graphToPrompt());
                      // edit p
             return p;
         }
