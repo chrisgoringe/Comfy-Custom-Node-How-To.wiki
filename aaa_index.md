@@ -44,6 +44,7 @@ Here are some guides on how to do things that have been contributed:
 *Extending the UI*
 - [Initial concepts in UI extension](./ui_1_starting)
 - [Some more advanced UI extension](./ui_2)
+- [Custom Widgets](./custom_widget)
 - [Getting control_after_generate](./control_after_generate)
 - [Changing the value of a widget](./changing_widgets)
 - [Adding and removing widgets](./remove_or_add_widget)
