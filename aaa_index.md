@@ -54,6 +54,9 @@ Here are some guides on how to do things that have been contributed:
 *Javascript core internals*
 - [The prompt object](./js_internals_prompt)
 
+*Odds and Ends*
+- [Short questions and answers](./quick_questions)
+
 ## Credits
 
 The following people have answered questions, or asked good ones, or made helpful suggestions, or written good clean code that I learned from. 
