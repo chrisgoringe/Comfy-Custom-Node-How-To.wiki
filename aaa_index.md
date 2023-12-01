@@ -69,3 +69,4 @@ Their inclusion here doesn't imply that they know about this wiki, or approve of
 - @wasasquatch:matrix.org on [ComfyUI dev](https://matrix.to/#/#comfyui_dev:matrix.org)
 - [TinyTerra](https://github.com/TinyTerra)
 - [Poyojo](https://www.reddit.com/user/Poyojo/)
+- [drago87](https://github.com/drago87)
