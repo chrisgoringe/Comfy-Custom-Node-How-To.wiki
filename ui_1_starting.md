@@ -60,14 +60,8 @@ Search in app.js for `invokeExtensions` - these are the methods that can be used
 Add a `js` folder to your repository, and in `__init__.py` include code along these lines:
 
 ```python
-import os, shutil
-import folder_paths
-
-module_js_directory = os.path.join(os.path.dirname(os.path.realpath(__file__)), "js")
-application_root_directory = os.path.dirname(folder_paths.__file__)
-application_web_extensions_directory = os.path.join(application_root_directory, "web", "extensions", "A_UNIQUE_NAME")
-
-shutil.copytree(module_js_directory, application_web_extensions_directory, dirs_exist_ok=True)
+WEB_DIRECTORY = "./js"
+__all__ = ["NODE_CLASS_MAPPINGS", "NODE_DISPLAY_NAME_MAPPINGS", "WEB_DIRECTORY"]
 ```
 
 When ComfyUI loads your custom node, the `js` directory will be copied to [comfy]/web/extensions/A_UNIQUE_NAME, and all `.js` files in it will be sent to the browser and executed when the page is loaded.
