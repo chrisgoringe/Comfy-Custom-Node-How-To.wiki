@@ -38,7 +38,9 @@ Here are some guides on how to do things that have been contributed:
 - [What order are nodes executed in?](./execution_order)
 - [Inputs which take anything](./star_inputs)
 - [Custom data types](./custom_data_types)
-- [Add to the API](./api)
+- Communicating between javascript and python
+  - From JavaScript to Python: [Add to the API](./api)
+  - From Python to Javascript: [Messages to nodes](./messages)
 
 *Extending the UI*
 - [Initial concepts in UI extension](./ui_1_starting)
