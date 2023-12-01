@@ -12,3 +12,12 @@ async def my_hander_method(request):
     x = post.get("something")
     return web.json_response({})
 ```
+
+In the javascript, the code is something like:
+```javascript
+function send_message(message) {
+    const body = new FormData();
+    body.append('something',message);
+    api.fetchApi("/a_new_path", { method: "POST", body, });
+}
+```
