@@ -17,4 +17,4 @@ def myMessageHandler(event) {
 api.addEventListener("my-message-handle", myMessageHandler);
 ```
 
-For more, take a look at the worked example here: Passing-control-to-javascript
+For more, take a look at the worked example here: [Passing control to javascript](https://github.com/chrisgoringe/Comfy-Custom-Node-How-To/wiki/Passing-control-to-javascript)
