@@ -5,7 +5,7 @@ In your custom node python file...
 ```python
 from server import PromptServer
 from aiohttp import web
-
+routes = PromptServer.instance.routes
 @routes.post('/a_new_path')
 async def my_hander_method(request):
     post = await request.post()
