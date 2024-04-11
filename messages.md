@@ -16,3 +16,5 @@ def myMessageHandler(event) {
 // in setup()
 api.addEventListener("my-message-handle", myMessageHandler);
 ```
+
+For more, take a look at the worked example here: Passing-control-to-javascript
