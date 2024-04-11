@@ -41,6 +41,7 @@ Here are some guides on how to do things that have been contributed:
 - Communicating between javascript and python
   - From JavaScript to Python: [Add to the API](./api)
   - From Python to Javascript: [Messages to nodes](./messages)
+  - A worked example: [Passing control to javascript](./Passing-control-to-javascript)
 
 *Extending the UI*
 - [Initial concepts in UI extension](./ui_1_starting)
@@ -60,7 +61,7 @@ Here are some guides on how to do things that have been contributed:
 
 ## Credits
 
-The following people have answered questions, or asked good ones, or made helpful suggestions, or written good clean code that I learned from. 
+The following people have answered questions, or asked good ones, or made helpful suggestions, or written good clean code that I learned from, or submitted PRs to improve this.
 
 Their inclusion here doesn't imply that they know about this wiki, or approve of it! Just that they have been part of making it happen, whether they know that or not :).
 
@@ -71,3 +72,4 @@ Their inclusion here doesn't imply that they know about this wiki, or approve of
 - [TinyTerra](https://github.com/TinyTerra)
 - [Poyojo](https://www.reddit.com/user/Poyojo/)
 - [drago87](https://github.com/drago87)
+- [lakmeer](https://github.com/lakmeer)
