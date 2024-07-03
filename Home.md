@@ -2,7 +2,9 @@
 An unofficial, practical, collaborative Q&A to getting started developing custom nodes for ComfyUI
 
 
-This repository is being retired; everything here will (eventually) be part of the more official docs at 
+## This repository is being retired
+
+Everything here will (eventually) be part of the more official docs at 
 [docs.comfy.org](https://docs.comfy.org/).
 
 
