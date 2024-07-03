@@ -1,3 +1,9 @@
+# This repository is being retired
+
+Everything here will (eventually) be part of 
+[docs.comfy.org](https://docs.comfy.org/).
+
+
 # A shameless plug
 
 I've learned most of what I know by writing custom nodes and solving problems as I've gone along. I try to make the code I write as clean and clear as I can, if only so that I can read it in the future. So this is a shameless plug for some of my custom nodes - the excuse being that you can read the code and see how I did things.
