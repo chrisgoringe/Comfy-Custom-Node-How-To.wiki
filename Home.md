@@ -1,14 +1,10 @@
-# Comfy Custom Node How-To
-An unofficial, practical, collaborative Q&A to getting started developing custom nodes for ComfyUI
-
-
-## This repository is being retired
+# This repository is being retired
 
 Everything here will (eventually) be part of the more official docs at 
 [docs.comfy.org](https://docs.comfy.org/).
 
-
-## But for the time being
+# Comfy Custom Node How-To
+An unofficial, practical, collaborative Q&A to getting started developing custom nodes for ComfyUI
 
 *Unofficial* - this guide isn't from the author(s) of ComfyUI. 
 
